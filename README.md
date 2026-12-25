@@ -3,9 +3,9 @@
 This is a two-week vacation assignment the 4th task to be exact.
 Using `react`, `tailwind` and `NextJS` to create a project that will serve as a learning platform and can be used to revise for the national exams.
 
-# Revise
+# Vise:
 
-This is the website's name. Implying the function of the website, and it's target audience.
+This is the website's name. Implying the main function of the website, and it's target audience. The primary function is to revise.
 
 ## Target Audience
 
